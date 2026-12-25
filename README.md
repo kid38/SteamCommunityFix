@@ -1,4 +1,4 @@
-A small fix for an issue with Steam Community pages, where it doesn't load images of games that are unavailable for you (such as for region-locked games).
+A small fix for an issue with Steam Community pages, where it doesn't load images of games that are unavailable for you (such as for region-locked games). Only works in a web browser, not the Steam client.
 
 <img width="1418" height="623" alt="image" src="https://github.com/user-attachments/assets/4691575c-1880-405c-bb99-c75dc9d1298d" />
 
